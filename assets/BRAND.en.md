@@ -1,27 +1,18 @@
 # LAQESYS — Brand assets
 
-This directory contains the approved LAQESYS wordmark and a repository banner derived from the product identity used on the official LAQESYS landing page.
+This directory contains the official LAQESYS brand artwork and the repository presentation banner.
 
 ## Assets
 
-- `laqesys-logo.svg`: approved wordmark, preserving the original embedded artwork.
-- `laqesys-github-banner.svg`: 1280 × 640 repository presentation banner.
+- `laqesys-logo-atualizado.png`: authoritative raster master of the current logo.
+- `laqesys-logo.svg`: scalable SVG container embedding the current approved PNG artwork.
+- `laqesys-github-banner.svg`: 1280 × 640 repository banner, refreshed with the current logo.
 
-## Visual system
+## Visual identity
 
-The palette below is taken from the LAQESYS landing page styles:
+The current logo uses charcoal lettering and symbol work with terracotta and olive-green accents on a warm, light background. The PNG master is the source of truth for the current colors and proportions. Do not derive replacement colors from the previous palette documented by earlier versions of this guide.
 
-| Role | Color | Hex |
-|---|---|---|
-| Primary ink | Charcoal | `#24251f` |
-| Secondary ink | Soft charcoal | `#34362f` |
-| Main background | Warm ivory | `#f0e9dc` |
-| Muted text | Warm gray | `#625d50` |
-| Borders | Sand | `#c9bead` |
-| Primary accent | Terracotta | `#a9472d` |
-| Deep accent | Dark terracotta | `#84351f` |
-| Secondary accent | Olive | `#596344` |
-| Deep olive | `#3d4931` |
+When creating new materials, sample colors directly from the approved PNG master rather than approximating them from screenshots or older assets.
 
 ## Typography
 
@@ -29,10 +20,10 @@ The product landing page uses DM Sans for interface and body text, and Cal Sans 
 
 ## Usage
 
-- Preserve the approved wordmark's proportions and artwork.
+- Preserve the proportions, colors, and artwork of the approved logo.
 - Do not recolor, distort, redraw, or add effects to the logo.
-- Use ivory or other quiet neutral backgrounds to maintain contrast.
-- Use terracotta and olive as accents, not as competing dominant colors.
+- Use quiet, light neutral backgrounds when the full logo is applied.
+- Use terracotta and olive-green only as accents, following the balance in the master artwork.
 - Keep layouts restrained, legible, and consistent with the product's evidence-led positioning.
 
 These assets document the product identity. This repository does not grant a general license to reuse the LAQESYS name, logo, or brand.
