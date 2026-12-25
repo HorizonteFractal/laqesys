@@ -52,6 +52,10 @@ LAQESYS is under development and validation. The descriptions in this repository
 - Separation and protection of each organization's data.
 - Product evolution guided by practical validation.
 
+## Brand assets
+
+The approved wordmark, repository banner, and usage guidance are available in [assets/](assets/), including the [brand guide](assets/BRAND.en.md).
+
 ## Contact
 
 Developed by **Horizonte Fractal**.
