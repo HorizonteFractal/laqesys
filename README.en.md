@@ -1,7 +1,7 @@
 # LAQESYS
 
 <p align="center">
-  <img src="../assets/laqesys-github-banner.svg" alt="LAQESYS — Evidence-driven B2B commercial intelligence" width="100%" />
+  <img src="assets/laqesys-github-banner.svg" alt="LAQESYS — Evidence-driven B2B commercial intelligence" width="100%" />
 </p>
 
 <p align="center">
