@@ -1,5 +1,13 @@
 # LAQESYS
 
+<p align="center">
+  <img src="../assets/laqesys-github-banner.svg" alt="LAQESYS — Evidence-driven B2B commercial intelligence" width="100%" />
+</p>
+
+<p align="center">
+  <strong>English</strong> · <a href="README.md">Ler em português</a>
+</p>
+
 **Evidence-driven B2B commercial intelligence.**
 
 LAQESYS is a platform in development designed to help commercial teams discover companies, research business context, and qualify B2B opportunities.
