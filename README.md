@@ -50,6 +50,10 @@ Consulte [Visão do produto](docs/PRODUCT.md) e [Roadmap público](docs/ROADMAP.
 - Separação e proteção dos dados de cada organização.
 - Evolução orientada por validação prática.
 
+## Identidade visual
+
+Os arquivos oficiais da marca, o banner do repositório e as orientações de uso estão em [assets/](assets/), incluindo o [guia de identidade visual](assets/BRAND.md).
+
 ## Contato
 
 Desenvolvido pela **Horizonte Fractal**.
